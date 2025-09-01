@@ -1,0 +1,13 @@
+/* header */
+
+header nav{
+    display: flex;
+    
+}
+header a{
+    font-size: 2rem;
+    background: #458FF6;
+    border-radius: 100%;
+    padding: 5px 15px;
+    color: white;
+}
