@@ -1,17 +1,198 @@
 /* header */
 
-header{
-    padding: 5px;
+header {
+    padding: 4vw 9vw;
 }
 
-header nav{
+header nav {
     display: flex;
-    
+    justify-content: space-between;
+    align-items: center;
 }
-header a{
-    font-size: 2rem;
+
+header nav ul {
+    display: flex;
+    gap: 15px;
+}
+
+header ul li {
+    color: #7D7987;
+}
+
+header ul li.paginaAtual {
+    color: #1F1534;
+    font-weight: bold;
+}
+
+header section.informacoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header section.informacoes h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 40px 50px;
+    width: 75%;
+}
+
+header section.informacoes h1 span {
+    color: #458FF6;
+}
+
+header section.informacoes p {
+    color: #7D7987;
+    margin: 20px 50px;
+    width: 50%;
+    line-height: 25px;
+}
+
+header section.informacoes button {
     background: #458FF6;
-    border-radius: 100%;
-    padding: 5px 15px;
     color: white;
+    padding: 10px 30px;
+    border-radius: 25px;
+    margin: 30px 50px;
+
+}
+
+/*cuidados*/
+
+section.cuidados {
+    padding: 4vw 9vw;
+}
+
+section.cuidados h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 40px 50px;
+    border-bottom: 2px solid black;
+    width: fit-content;
+    margin: auto;
+    padding-bottom: 1vw;
+}
+
+section.cuidados p {
+    color: #7D7987;
+    text-align: center;
+    width: 50%;
+    margin: 40px auto;
+    line-height: 25px;
+}
+
+section.cuidados div.divs {
+    display: flex;
+    justify-content: space-between;
+}
+
+section.cuidados div.checkup,
+section.cuidados div.automedicacao,
+section.cuidados div.registro {
+    border: 2px solid #b3afbe;
+    border-radius: 25px;
+    margin: 0 15px;
+    padding: 2vw 0;
+    width: 40%;
+}
+
+section.cuidados div.checkup img,
+section.cuidados div.automedicacao img,
+section.cuidados div.registro img {
+    text-align: center;
+    margin: 1vw 5vw;
+}
+
+section.cuidados div.checkup h3,
+section.cuidados div.automedicacao h3,
+section.cuidados div.registro h3 {
+    font-weight: bold;
+    margin: 0 5vw;
+}
+
+section.cuidados div.checkup p,
+section.cuidados div.automedicacao p,
+section.cuidados div.registro p {
+    text-align: left;
+    width: 60%;
+    line-height: 25px;
+}
+
+section.cuidados button {
+    border: 2px solid #458FF6;
+    padding: 10px 30px;
+    border-radius: 25px;
+    color: #458FF6;
+    display: block;
+    margin: 5vw auto;
+}
+
+/* depoimentos */
+
+section.depoimentos {
+    background: #5A98F2;
+    padding: 5vw;
+    width: 60%;
+    margin: 10vw auto;
+    border-radius: 25px;
+}
+
+section.depoimentos h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 40px 50px;
+    border-bottom: 2px solid white;
+    width: fit-content;
+    margin: auto;
+    color: white;
+    padding-bottom: 1vw;
+}
+
+section.depoimentos div.depoimento {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3vw 0 0 0;
+    gap: 5vw;
+}
+
+section.depoimentos p {
+    color: white;
+    width: 50%;
+    line-height: 25px;
+}
+
+section.depoimentos img {
+    border-radius: 100%;
+    border: 5px solid white;
+}
+
+/* footer */
+footer {
+    padding: 4vw 9vw;
+    display: flex;
+    justify-content: space-between;
+    background: #5A98F2;
+}
+
+footer h3 {
+    color: white;
+    font-weight: bold;
+}
+
+footer p {
+    color: white;
+    width: 80%;
+    line-height: 25px;
+}
+
+footer p.espaco{
+    margin: 5vw 0;
+}
+
+footer ul li {
+    color: white;
+    margin: 15px 0;
 }
